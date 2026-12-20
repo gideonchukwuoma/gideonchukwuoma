@@ -10,26 +10,26 @@
          width="45" /> I'm Gideon Chukwuoma!
 </h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=egideons&label=Views&color=blue&style=plastic" alt="My profile views" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=gideonchukwuoma&label=Views&color=blue&style=plastic" alt="My profile views" /> </p>
 
-<!-- <a href="https://github.com/egideons">
+<!-- <a href="https://github.com/gideonchukwuoma">
   <img align="left" alt="Gideon's Github" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
 </a>
-<a href="https://twitter.com/egideonchuks">
+<a href="https://twitter.com/gideonchukwuoma">
   <img align="left" alt="Gideon's Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
 </a>
-<a href="https://linkedin.com/in/egideons">
+<a href="https://linkedin.com/in/gideonchukwuoma">
   <img align="left" alt="Gideon's Linkdein" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
 </a> -->
 
-[![Linkedin Badge](https://img.shields.io/badge/-Gideon-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/egideons)](https://www.linkedin.com/in/egideons/)
-[![Twitter Badge](https://img.shields.io/badge/-@egideonchuks-black?style=for-the-badge&logo=twitter&logoColor=white&link=https://twitter.com/egideonchuks)](https://mobile.twitter.com/egideonchuks)
-[![My Badge](https://img.shields.io/badge/-Gideon.Chukwuoma.Chimemerie-green?style=for-the-badge&logo=Google-Chrome&logoColor=white&link=https://linktr.ee/egideons)](https://linktr.ee/egideons/)
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/gideonchukwuoma)](https://www.linkedin.com/in/gideonchukwuoma/)
+[![Twitter Badge](https://img.shields.io/badge/-Twitter-black?style=for-the-badge&logo=twitter&logoColor=white&link=https://twitter.com/gideonchukwuoma)](https://mobile.twitter.com/gideonchukwuoma)
+[![My Badge](https://img.shields.io/badge/-Website-green?style=for-the-badge&logo=Google-Chrome&logoColor=white&link=https://linktr.ee/gideonchukwuoma)](https://gideonchukwuoma.com/)
 
 ## 👤 About me
 
 - My Name is Chukwuoma Gideon Chimemerie.
-- 💻 I am a Mid-Senior Mobile Developer (Flutter/Dart) with over 4 Years of Experience.
+- 💻 I am a Senior Mobile Engineer (Flutter/Dart) with more than 6 Years of Experience.
 - 📫 You can reach me by [Mail](mailto:gideon.dart@gmail.com).
 - ⚡ Fact: I am a Christian.
 - 🌍 I am from Nigeria.
@@ -37,9 +37,9 @@
 
 <!-- Social handles -->
 
-[![Twitter: egideonchuks](https://img.shields.io/twitter/follow/egideonchuks?style=social)](https://twitter.com/egideonchuks)
-[![Linkedin: egideons](https://img.shields.io/badge/-egideons-blue?style=flat-square&logo=Linkedin&logoColor=white&link=linkedin.com/in/egideons/)](linkedin.com/in/egideons/)
-[![GitHub egideons](https://img.shields.io/github/followers/egideons?label=follow&style=social)](https://github.com/egideons)
+[![Twitter: gideonchukwuoma](https://img.shields.io/twitter/follow/gideonchukwuoma?style=social)](https://twitter.com/gideonchukwuoma)
+[![Linkedin: gideonchukwuoma](https://img.shields.io/badge/-gideonchukwuoma-blue?style=flat-square&logo=Linkedin&logoColor=white&link=linkedin.com/in/gideonchukwuoma/)](linkedin.com/in/gideonchukwuoma/)
+[![GitHub gideonchukwuoma](https://img.shields.io/github/followers/gideonchukwuoma?label=follow&style=social)](https://github.com/gideonchukwuoma)
 
 <!-- List of my skills -->
 
@@ -78,42 +78,43 @@
 
 <picture>
   <source
-    srcset="https://github-readme-stats.vercel.app/api?username=egideons&show_icons=true&theme=transparent&include_all_commits=false&custom_title=My%20GitHub%20Stats"
+    srcset="https://github-readme-stats.vercel.app/api?username=gideonchukwuoma&show_icons=true&theme=transparent&include_all_commits=false&custom_title=My%20GitHub%20Stats"
     media="(prefers-color-scheme: dark)"
   />
   <source
-    srcset="https://github-readme-stats.vercel.app/api?username=egideons&show_icons=true&theme=transparent&include_all_commits=false&custom_title=My%20GitHub%20Stats"
+    srcset="https://github-readme-stats.vercel.app/api?username=gideonchukwuoma&show_icons=true&theme=transparent&include_all_commits=false&custom_title=My%20GitHub%20Stats"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
-<img src="https://github-readme-stats.vercel.app/api?username=egideons&show_icons=true"/>
+<img src="https://github-readme-stats.vercel.app/api?username=gideonchukwuoma&show_icons=true"/>
 </picture>
 
 <!-- Streak Stats -->
 
 <picture>
   <source
-    srcset="https://github-readme-streak-stats.herokuapp.com/?user=egideons&show_icons=true&theme=transparent&include_all_commits=true&custom_title=My%20GitHub%20Stats"
+    srcset="https://github-readme-streak-stats.herokuapp.com/?user=gideonchukwuoma&show_icons=true&theme=transparent&include_all_commits=true&custom_title=My%20GitHub%20Stats"
     media="(prefers-color-scheme: dark)"
   />
   <source
-    srcset="https://github-readme-streak-stats.herokuapp.com/?user=egideons&show_icons=true&theme=transparent&include_all_commits=true&custom_title=My%20GitHub%20Stats"
+    srcset="https://github-readme-streak-stats.herokuapp.com/?user=gideonchukwuoma&show_icons=true&theme=transparent&include_all_commits=true&custom_title=My%20GitHub%20Stats"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=egideons&show_icons=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=gideonchukwuoma&show_icons=true"/>
 </picture>
 
-<!-- <img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=egideons&theme=vue" /> -->
+<!-- <img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=gideonchukwuoma&theme=vue" /> -->
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=egideons&layout=compact&theme=transparent&langs_count=6)](https://github.com/egideons)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gideonchukwuoma&layout=compact&theme=transparent&langs_count=6)](https://github.com/gideonchukwuoma)
 
 [![wakatime](https://wakatime.com/badge/user/90acafa5-8b31-4fad-9c88-c6780ccb35cf.svg?style=for-the-badge)](https://wakatime.com/@90acafa5-8b31-4fad-9c88-c6780ccb35cf)
+
 
 ---
 
 ## 💳 Github Profile Summary Card
 
 <p align="center-left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=egideons&theme=transparent"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gideonchukwuoma&theme=transparent"/>
 </p>
 
 ---
