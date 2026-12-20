@@ -10,7 +10,7 @@
          width="45" /> I'm Gideon Chukwuoma!
 </h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gideonchukwuoma&label=Views&color=blue&style=plastic" alt="My profile views" /> </p>
+<!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=gideonchukwuoma&label=Views&color=blue&style=plastic" alt="My profile views" /> </p> -->
 
 <!-- <a href="https://github.com/gideonchukwuoma">
   <img align="left" alt="Gideon's Github" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
